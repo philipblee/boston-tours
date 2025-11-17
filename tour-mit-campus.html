@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIT Campus Tour - CityQuest Boston</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+        }
+        
+        .header {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .header h1 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .back-link {
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: opacity 0.3s;
+        }
+        
+        .back-link:hover {
+            opacity: 0.7;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .stop-card {
+            background: #eff6ff;
+            border-left: 5px solid #2563eb;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .stop-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .stop-number {
+            background: #2563eb;
+            color: white;
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+        
+        .stop-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1f2937;
+        }
+        
+        .stop-content {
+            color: #374151;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        
+        .stop-content p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .stop-content p:last-child {
+            margin-bottom: 0;
+        }
+        
+        .tour-info {
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .tour-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .tour-stat {
+            text-align: center;
+            padding: 0.75rem;
+            background: white;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <a href="boston-tours-home.html" class="back-link">← Back to Tours</a>
+    
+    <div class="header">
+        <h1>🔬 MIT Campus Tour</h1>
+        <p>Explore the world's premier technology institute where innovation shapes the future</p>
+    </div>
+
+    <div class="container">
+        <div class="tour-info">
+            <h3 style="margin-bottom: 1rem; color: #92400e;">Tour Information</h3>
+            <p style="color: #92400e; margin-bottom: 1rem;">Discover the Massachusetts Institute of Technology, founded in 1861 and recognized globally as the leader in science, engineering, and technological innovation. Walk through a campus where Nobel laureates conduct groundbreaking research and students develop technologies that transform industries and improve lives worldwide.</p>
+            
+            <div class="tour-stats">
+                <div class="tour-stat">
+                    <div>⏱️ Duration</div>
+                    <div style="color: #2563eb;">100 minutes</div>
+                </div>
+                <div class="tour-stat">
+                    <div>🚶‍♂️ Distance</div>
+                    <div style="color: #2563eb;">2.0 miles</div>
+                </div>
+                <div class="tour-stat">
+                    <div>📍 Stops</div>
+                    <div style="color: #2563eb;">10 locations</div>
+                </div>
+                <div class="tour-stat">
+                    <div>🎯 Difficulty</div>
+                    <div style="color: #2563eb;">Easy</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">1</div>
+                <div class="stop-title">MIT Main Entrance & Lobby 7</div>
+            </div>
+            <div class="stop-content">
+                <p>Enter MIT through the iconic Main Building entrance at 77 Massachusetts Avenue, where the grand limestone facade and classical columns welcome you to one of the world's most prestigious technological institutions. Built in 1916, this impressive structure houses the famous infinite corridor, a quarter-mile-long hallway that connects multiple buildings and serves as the campus's central nervous system. The building's neoclassical architecture reflects the period's belief that technological education deserved the same architectural dignity as traditional liberal arts institutions, establishing MIT's commitment to combining scientific rigor with cultural sophistication.</p>
+                
+                <p>The entrance leads to Lobby 7, the ceremonial heart of MIT where students, faculty, and visitors gather beneath soaring ceilings and elegant architectural details that create an atmosphere of intellectual grandeur. This space hosts major institute events, from freshman orientation to Nobel Prize celebrations, serving as a symbol of MIT's institutional pride and academic achievement. The lobby's design balances formality with accessibility, reflecting MIT's unique culture that combines rigorous scientific inquiry with democratic ideals and practical problem-solving orientation that has defined the institute since its founding.</p>
+                
+                <p>Notice the architectural details that combine classical elements with modern functionality, including the coffered ceiling and marble columns that create visual grandeur while accommodating heavy foot traffic and diverse activities. The space often displays student projects and research exhibits that demonstrate the innovative work happening throughout the campus. Look for the bronze plaques and institutional symbols that connect contemporary MIT with its historical mission to advance "learning and labor" through practical applications of scientific knowledge. The entrance embodies MIT's philosophy that technological progress serves humanity best when it combines rigorous research with ethical responsibility and broad social vision.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">2</div>
+                <div class="stop-title">Infinite Corridor & Building 10</div>
+            </div>
+            <div class="stop-content">
+                <p>Walk the famous Infinite Corridor, MIT's quarter-mile indoor pathway that connects the main academic buildings and serves as the campus's primary circulation route, allowing students and faculty to travel between classes and laboratories without exposure to harsh New England weather. This remarkable engineering solution to a practical problem exemplifies MIT's approach to design challenges, creating spaces that prioritize function while contributing to campus community life. The corridor's length and straight path have made it legendary among students, who use it for everything from impromptu social gatherings to elaborate pranks that have become part of MIT folklore.</p>
+                
+                <p>The corridor connects multiple departments and research facilities, creating opportunities for interdisciplinary collaboration and spontaneous intellectual exchange that fuel innovation across traditional academic boundaries. Along its length, bulletin boards announce research opportunities, student activities, and academic lectures that reflect the campus's vibrant intellectual life. The corridor has witnessed countless breakthrough moments when researchers from different fields encountered each other's work and discovered unexpected connections that led to revolutionary discoveries in fields ranging from artificial intelligence to biomedical engineering.</p>
+                
+                <p>Notice the corridor's utilitarian design that prioritizes practical movement while accommodating the diverse needs of a research university, from moving large equipment to facilitating casual conversation between colleagues. The walls display student artwork, research posters, and announcements that create a constantly changing gallery of campus life and achievement. Look for the way natural light enters through strategically placed windows and skylights, creating visual interest and wayfinding cues along the corridor's considerable length. The Infinite Corridor represents MIT's genius for solving practical problems through innovative design that enhances both functionality and community life, demonstrating how engineering thinking can improve everyday experiences while advancing larger institutional missions.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">3</div>
+                <div class="stop-title">Killian Court & Great Dome</div>
+            </div>
+            <div class="stop-content">
+                <p>Enter Killian Court, MIT's formal quadrangle crowned by the magnificent Great Dome, which serves as the institute's most recognizable landmark and architectural centerpiece. The court, named after MIT president James Killian, creates a ceremonial space for major institute events including commencement, while the 150-foot classical dome provides a focal point that unifies the surrounding buildings and establishes MIT's presence in the Cambridge skyline. The dome's design, inspired by the Pantheon in Rome, reflects the founders' belief that technological education deserved architectural grandeur equal to any classical institution.</p>
+                
+                <p>The Great Dome houses MIT's original library and continues to serve as a symbol of the institute's commitment to combining scientific research with broader intellectual and cultural pursuits that characterize a complete education. The dome's prominence has made it a target for elaborate student pranks, including the famous placement of a campus police car on its peak, demonstrating how MIT's culture embraces creativity and ingenuity even in non-academic contexts. These traditions reflect the institute's unique character that values both serious research and playful innovation, creating an environment where technical excellence coexists with humor and imagination.</p>
+                
+                <p>Notice the dome's perfect proportions and classical details that create visual harmony while serving as a beacon visible from throughout Cambridge and Boston, establishing MIT's presence as a major intellectual institution. The court's formal landscaping and limestone facades create a sense of permanence and tradition that balances MIT's forward-looking research mission with respect for academic heritage. Look for the way the dome's copper surface has developed a distinctive green patina over decades of exposure to New England weather, adding character while demonstrating the building's endurance through changing times. The Great Dome embodies MIT's mission to advance knowledge that will benefit humanity, serving as both a practical building and a symbol of the institute's continuing commitment to excellence in science, engineering, and innovation.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">4</div>
+                <div class="stop-title">Ray and Maria Stata Center</div>
+            </div>
+            <div class="stop-content">
+                <p>Approach the Ray and Maria Stata Center, designed by renowned architect Frank Gehry and completed in 2004, which houses MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL) in a building that embodies innovation through its revolutionary architectural design. The center's dramatic angular forms, tilted walls, and unconventional materials create spaces that challenge traditional notions of academic architecture while providing flexible research environments that can adapt to rapidly changing technological needs. Gehry's design philosophy emphasizes buildings as creative catalysts that inspire innovation through their very form and spatial organization.</p>
+                
+                <p>The Stata Center represents MIT's commitment to cutting-edge research in computer science, artificial intelligence, and related fields that are transforming every aspect of contemporary life from communication to transportation to medicine. The building houses laboratories where researchers develop machine learning algorithms, robotics systems, and cybersecurity technologies that will shape the future of human civilization. Its unconventional design reflects the revolutionary nature of the research conducted within, where traditional boundaries between disciplines dissolve and new forms of knowledge emerge from unexpected combinations of expertise and imagination.</p>
+                
+                <p>Notice the building's bold geometric forms and varied materials that create visual excitement while providing practical benefits including natural light, acoustic control, and flexible interior spaces that can be reconfigured as research needs evolve. The center's public spaces and informal meeting areas encourage spontaneous collaboration between researchers from different fields, fostering the interdisciplinary thinking essential to contemporary scientific breakthrough. Look for the building's integration of art and technology, including interactive displays and digital installations that demonstrate ongoing research while creating an inspiring environment for creativity and discovery. The Stata Center embodies MIT's philosophy that breakthrough innovation requires both rigorous technical expertise and creative thinking that challenges conventional approaches to complex problems.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">5</div>
+                <div class="stop-title">MIT Museum & Hart Nautical Gallery</div>
+            </div>
+            <div class="stop-content">
+                <p>Visit the MIT Museum, which showcases the institute's remarkable history of innovation and its ongoing research through exhibits that make complex technological concepts accessible to broad audiences while preserving important artifacts and documents that tell the story of scientific progress. The museum houses collections ranging from early computing machines to cutting-edge robotics, demonstrating how MIT research has transformed from theoretical investigations into practical applications that improve daily life. The institution serves as a bridge between the MIT community and the public, translating specialized research into exhibits that inspire curiosity about science and technology among visitors of all ages and backgrounds.</p>
+                
+                <p>The Hart Nautical Gallery within the museum displays MIT's distinguished history in naval architecture and ocean engineering, fields where the institute has led major advances in ship design, underwater exploration, and marine technology. The collection includes beautiful ship models, innovative hull designs, and interactive exhibits that explain how engineering principles apply to maritime challenges from cargo transportation to deep-sea research. These displays honor MIT's role in developing technologies that enabled advances in global commerce, naval warfare, and scientific exploration of the world's oceans.</p>
+                
+                <p>Notice the museum's approach to explaining complex technologies through hands-on exhibits and clear visualizations that make advanced concepts understandable without sacrificing scientific accuracy or sophistication. The displays often feature working models and interactive demonstrations that allow visitors to experience engineering principles firsthand while learning about their applications in real-world situations. Look for the connections between historical innovations and contemporary research, showing how past breakthroughs laid foundations for current investigations that will yield future technological advances. The museum embodies MIT's commitment to public education and its belief that scientific knowledge should benefit all society, not just academic specialists, while inspiring future generations to pursue careers in science, technology, engineering, and mathematics.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">6</div>
+                <div class="stop-title">Koch Institute for Integrative Cancer Research</div>
+            </div>
+            <div class="stop-content">
+                <p>Explore the Koch Institute for Integrative Cancer Research, a cutting-edge facility that represents MIT's commitment to applying engineering and physical sciences principles to solve fundamental biological problems, particularly the challenge of understanding and treating cancer. Opened in 2010, this state-of-the-art building houses laboratories where interdisciplinary teams combine expertise in biology, chemistry, physics, and engineering to develop new approaches to cancer detection, treatment, and prevention. The institute exemplifies MIT's unique approach to medical research that emphasizes quantitative analysis and technological innovation rather than traditional descriptive biological methods.</p>
+                
+                <p>The Koch Institute's research programs focus on developing nanotechnology-based drug delivery systems, advanced imaging techniques for early cancer detection, and personalized medicine approaches that tailor treatments to individual patients' genetic profiles and tumor characteristics. The facility brings together researchers who might never collaborate in traditional academic departments, creating opportunities for breakthrough discoveries that emerge from combining different scientific perspectives and methodological approaches. The institute's work demonstrates how MIT's engineering culture can revolutionize biomedical research by treating biological systems as complex engineering challenges that yield to systematic analysis and innovative design solutions.</p>
+                
+                <p>Notice the building's modern design that prioritizes flexible laboratory spaces, collaborative work areas, and advanced technological infrastructure necessary for contemporary biomedical research at the intersection of multiple disciplines. The facility includes specialized equipment for cell culture, genetic analysis, and nanomaterial fabrication that enables research impossible in traditional biology laboratories. Look for the way the building's architecture encourages interaction between researchers from different backgrounds through shared common spaces and open laboratory designs that facilitate communication and collaboration. The Koch Institute represents MIT's vision of how technological innovation can address humanity's most pressing health challenges while training the next generation of scientists and engineers to continue advancing the frontiers of knowledge and medical practice.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">7</div>
+                <div class="stop-title">Media Lab & E14 Building</div>
+            </div>
+            <div class="stop-content">
+                <p>Discover the MIT Media Lab, housed in the distinctive E14 building designed by Fumihiko Maki, where researchers explore the convergence of technology, multimedia, arts, and design to create innovations that enhance human communication and creativity. Founded in 1985, the Media Lab pioneered interdisciplinary research that combines computer science with psychology, sociology, and artistic practice, developing technologies that have transformed how people interact with information and each other. The lab's approach emphasizes learning through making, encouraging researchers to build working prototypes that test theoretical concepts through practical application and user interaction.</p>
+                
+                <p>Media Lab research has produced breakthrough innovations in areas ranging from wearable computing and artificial intelligence to digital music and interactive media that have influenced entire industries and changed how people experience technology. The lab's faculty and students work on projects that blur traditional boundaries between science and art, engineering and humanities, creating new forms of expression and communication that expand human capability and understanding. The facility serves as a model for how academic research can engage directly with contemporary culture while maintaining rigorous scientific standards and producing practical applications that benefit society.</p>
+                
+                <p>Notice the building's transparent design with extensive use of glass that makes research activities visible to passersby, reflecting the Media Lab's commitment to open innovation and public engagement with technological development. The structure includes flexible spaces that can accommodate diverse research projects from robotics workshops to multimedia studios, enabling rapid prototyping and iterative design processes essential to contemporary innovation. Look for the displays of student and faculty work throughout the building that demonstrate the creative and technical excellence that characterizes Media Lab research. The facility embodies MIT's belief that the most important technological advances emerge from combining rigorous scientific training with creative vision and willingness to experiment with unconventional approaches to complex problems.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">8</div>
+                <div class="stop-title">Sloan School of Management</div>
+            </div>
+            <div class="stop-content">
+                <p>Enter the MIT Sloan School of Management, where business education meets technological innovation to prepare leaders who can navigate the complex challenges of contemporary global commerce and entrepreneurship. Established in 1952, Sloan has distinguished itself through its analytical approach to management education that emphasizes data-driven decision making, systematic problem solving, and understanding of how technology reshapes business practices and competitive dynamics. The school's curriculum integrates traditional business disciplines with cutting-edge research in areas including artificial intelligence, sustainable development, and digital transformation that define 21st-century commerce.</p>
+                
+                <p>Sloan's faculty and students work closely with MIT's engineering and science departments to develop business applications for emerging technologies while ensuring that technological development considers market needs and social impacts from the earliest stages of innovation. The school has produced leaders in technology companies, consulting firms, and financial institutions who apply MIT's analytical rigor to business strategy, operations management, and organizational design. The program emphasizes entrepreneurship and innovation management, recognizing that technological progress requires not only scientific breakthroughs but also effective business models and leadership skills that can bring innovations to market successfully.</p>
+                
+                <p>Notice the school's modern facilities that include case study classrooms, technology-enhanced learning spaces, and collaborative areas designed to support the intensive teamwork and analytical thinking that characterize contemporary management education. The building houses centers for entrepreneurship, finance, and operations research that provide students with access to real-world business challenges and opportunities to apply their learning through consulting projects and startup ventures. Look for the integration of technology throughout the learning environment, from interactive displays to video conferencing capabilities that connect students with business leaders and research collaborators around the world. The Sloan School represents MIT's recognition that technological innovation requires business expertise and leadership skills to achieve maximum social and economic impact.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">9</div>
+                <div class="stop-title">Student Innovation Labs & Maker Spaces</div>
+            </div>
+            <div class="stop-content">
+                <p>Explore MIT's extensive network of student innovation labs and maker spaces, where undergraduates and graduate students transform theoretical knowledge into working prototypes through hands-on projects that bridge multiple disciplines and demonstrate practical applications of scientific principles. These facilities provide access to advanced manufacturing equipment including 3D printers, laser cutters, electronics workshops, and machine shops that enable students to build everything from medical devices to robotics systems to sustainable energy solutions. The spaces reflect MIT's "mens et manus" (mind and hand) motto by emphasizing learning through making and encouraging students to test ideas through practical experimentation.</p>
+                
+                <p>The innovation labs serve as incubators for student entrepreneurship and creativity, providing resources and mentorship that have launched numerous successful startups and social ventures that address global challenges ranging from clean energy to educational technology to healthcare access. Students from different departments collaborate on projects that combine their diverse expertise, creating innovations that emerge from interdisciplinary thinking and collaborative problem-solving. These spaces have produced breakthrough inventions including life-saving medical devices, environmental monitoring systems, and educational technologies that demonstrate how student creativity can generate solutions with real-world impact and commercial potential.</p>
+                
+                <p>Notice the labs' flexible design that accommodates rapidly changing project needs and enables students to move seamlessly between design, prototyping, testing, and refinement phases of the innovation process. The spaces include both individual work areas and collaborative zones that support different learning and working styles while providing access to specialized equipment and technical expertise. Look for the diverse range of projects in development, from engineering problem sets to independent research to competition entries that showcase the breadth and depth of student talent and ambition. The innovation labs embody MIT's commitment to experiential learning and its belief that the most effective education combines theoretical understanding with practical application, preparing students to become leaders and innovators who can address the complex challenges facing contemporary society.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header">
+                <div class="stop-number">10</div>
+                <div class="stop-title">Charles River Campus & Great Court</div>
+            </div>
+            <div class="stop-content">
+                <p>Conclude your MIT tour along the Charles River campus, where the institute's relationship with the Boston metropolitan area becomes visible through spectacular views of the city skyline and the waterway that connects MIT to the broader regional innovation ecosystem. The riverside location provides recreational opportunities for the MIT community while symbolizing the institute's role as a bridge between academic research and practical application that serves regional and global needs. The campus's integration with the Charles River demonstrates how technological institutions can enhance rather than isolate themselves from their urban environments, creating spaces that benefit both academic and broader communities.</p>
+                
+                <p>The riverside setting reflects MIT's historical connection to Boston's maritime and industrial economy, which provided both inspiration and financial support for the institute's founding and early development in the 19th century. The location continues to facilitate collaboration with Boston-area technology companies, research hospitals, and other universities that form one of the world's most concentrated innovation ecosystems. The campus's accessibility via public transportation and its integration with surrounding neighborhoods demonstrate how academic institutions can contribute to urban vitality while maintaining their distinctive educational and research missions.</p>
+                
+                <p>Notice how the river setting creates recreational and social opportunities that enhance campus life while providing spaces for reflection and inspiration that complement the intense intellectual work of research and study. The waterfront paths accommodate walkers, runners, and cyclists who represent both the MIT community and broader Cambridge and Boston populations who share these public spaces. Look for the way MIT's buildings create an impressive architectural ensemble when viewed from across the river, establishing the institute's prominent place in the regional landscape. The riverside campus embodies MIT's vision of how technological education and research can enhance rather than separate from broader human community, creating institutions that serve not only their immediate academic purposes but also contribute to the cultural, economic, and social vitality of their regions and the global community they ultimately serve.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

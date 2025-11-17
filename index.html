@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityQuest Boston - Explore America's Historic City</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 3rem 0;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        .header h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .tours-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .tour-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .tour-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        }
+        
+        .tour-image {
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .tour-category {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+        
+        .historic { background: #dc2626; }
+        .cultural { background: #16a34a; }
+        .educational { background: #2563eb; }
+        .sports { background: #ea580c; }
+        .museums { background: #7c3aed; }
+        .shopping { background: #374151; }
+        .neighborhoods { background: #a16207; }
+        .waterfront { background: #0891b2; }
+        .nature { background: #059669; }
+        
+        .tour-content {
+            padding: 1.5rem;
+        }
+        
+        .tour-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+        }
+        
+        .tour-description {
+            color: #6b7280;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        
+        .tour-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 1rem;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.85rem;
+            color: #6b7280;
+        }
+        
+        .tour-stat {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+        
+        .status-ready { 
+            background: #10b981; 
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+        
+        .status-coming { 
+            background: #f59e0b; 
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin: 3rem 0 1.5rem 0;
+        }
+        
+        .section-header h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .section-header p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🏛️ CityQuest Boston</h1>
+        <p>Discover America's most historic city through immersive walking tours that transform exploration into unforgettable experiences</p>
+    </div>
+
+    <div class="container">
+        <div class="section-header">
+            <h2>Historic Core Tours</h2>
+            <p>Boston's most iconic landmarks and Revolutionary War sites</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-boston-public-garden.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%2334d399%22 width=%22400%22 height=%22200%22/><circle fill=%22%2306b6d4%22 cx=%22200%22 cy=%22100%22 r=%2260%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2224%22 font-family=%22Arial%22>🦢 Garden</text></svg>')">
+                    <div class="tour-category historic">Historic Core</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Boston Public Garden</div>
+                    <div class="tour-description">America's first public garden featuring swan boats, Victorian landscaping, and beloved literary landmarks from Make Way for Ducklings.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 60 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.2 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-freedom-trail.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23dc2626%22 width=%22400%22 height=%22200%22/><rect fill=%22%23b91c1c%22 x=%220%22 y=%2280%22 width=%22400%22 height=%2240%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2220%22 font-family=%22Arial%22>🔔 Freedom</text></svg>')">
+                    <div class="tour-category historic">Historic Core</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Freedom Trail - Downtown</div>
+                    <div class="tour-description">Follow the red brick path through Revolutionary War sites including Boston Common, State House, and Faneuil Hall.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 90 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.0 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-beacon-hill.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23a16207%22 width=%22400%22 height=%22200%22/><rect fill=%22%23d97706%22 x=%2250%22 y=%2250%22 width=%22100%22 height=%22100%22/><rect fill=%22%23d97706%22 x=%22250%22 y=%2250%22 width=%22100%22 height=%22100%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2220%22 font-family=%22Arial%22>🏠 Beacon</text></svg>')">
+                    <div class="tour-category historic">Historic Core</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Beacon Hill</div>
+                    <div class="tour-description">Cobblestone streets, gas lamps, and magnificent Victorian brownstones in Boston's most photogenic neighborhood.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 75 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-boston-common.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%2316a34a%22 width=%22400%22 height=%22200%22/><circle fill=%22%2334d399%22 cx=%22200%22 cy=%22100%22 r=%2250%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2218%22 font-family=%22Arial%22>🌳 Common</text></svg>')">
+                    <div class="tour-category historic">Historic Core</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Boston Common</div>
+                    <div class="tour-description">America's first public park, established in 1634, featuring historic monuments and beautiful seasonal displays.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 45 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.0 mile</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-commonwealth-avenue.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23059669%22 width=%22400%22 height=%22200%22/><rect fill=%22%23d4af37%22 x=%2260%22 y=%2280%22 width=%2280%22 height=%2240%22/><rect fill=%22%23d4af37%22 x=%22160%22 y=%2260%22 width=%2280%22 height=%2280%22/><rect fill=%22%23d4af37%22 x=%22260%22 y=%2280%22 width=%2280%22 height=%2240%22/><text x=%22200%22 y=%22185%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>🗿 Commonwealth</text></svg>')">
+                    <div class="tour-category historic">Historic Core</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Commonwealth Avenue Mall</div>
+                    <div class="tour-description">Tree-lined pedestrian walkway with magnificent statues, Victorian architecture, and peaceful urban oasis.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 75 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-charles-river.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%230891b2%22 width=%22400%22 height=%22200%22/><path d=%22M0,100 Q100,60 200,100 T400,100%22 fill=%22%2306b6d4%22 stroke=%22%23ffffff%22 stroke-width=%222%22/><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2218%22 font-family=%22Arial%22>🌊 Charles River</text></svg>')">
+                    <div class="tour-category waterfront">Waterfront</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Charles River & Esplanade</div>
+                    <div class="tour-description">Scenic waterfront walk featuring Hatch Shell, spectacular skyline views, and outdoor concert venues.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 90 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.2 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">READY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Educational Institutions</h2>
+            <p>World-renowned universities and centers of learning</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-harvard-university.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%238B0000%22 width=%22400%22 height=%22200%22/><rect fill=%22%23FFD700%22 x=%22150%22 y=%2250%22 width=%22100%22 height=%22100%22/><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2218%22 font-family=%22Arial%22>🎓 Harvard</text></svg>')">
+                    <div class="tour-category educational">Educational</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Harvard University Campus</div>
+                    <div class="tour-description">America's oldest university featuring Harvard Yard, historic buildings, and centuries of academic excellence.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 120 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-mit-campus.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23000080%22 width=%22400%22 height=%22200%22/><circle fill=%22%23C0C0C0%22 cx=%22200%22 cy=%22100%22 r=%2260%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22%23000080%22 font-size=%2220%22 font-family=%22Arial%22>🔬 MIT</text></svg>')">
+                    <div class="tour-category educational">Educational</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">MIT Campus</div>
+                    <div class="tour-description">World's leading technology institute with cutting-edge architecture, innovation labs, and scientific breakthroughs.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 100 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.0 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-boston-university.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23CC0000%22 width=%22400%22 height=%22200%22/><rect fill=%22%23FFFFFF%22 x=%22160%22 y=%2270%22 width=%2280%22 height=%2260%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22%23CC0000%22 font-size=%2216%22 font-family=%22Arial%22>BU</text></svg>')">
+                    <div class="tour-category educational">Educational</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Boston University</div>
+                    <div class="tour-description">Large private research university stretching along Commonwealth Avenue with modern facilities and urban campus.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 85 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-northeastern-university.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23C41E3A%22 width=%22400%22 height=%22200%22/><rect fill=%22%23000000%22 x=%22100%22 y=%2260%22 width=%22200%22 height=%2280%22/><text x=%22200%22 y=%22108%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>Northeastern</text></svg>')">
+                    <div class="tour-category educational">Educational</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Northeastern University</div>
+                    <div class="tour-description">Dynamic urban campus known for cooperative education, research innovation, and modern academic facilities.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 75 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Sports & Entertainment</h2>
+            <p>Legendary venues and championship history</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-fenway-park.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23006400%22 width=%22400%22 height=%22200%22/><rect fill=%22%2332CD32%22 x=%220%22 y=%22100%22 width=%22400%22 height=%22100%22/><rect fill=%22%238B4513%22 x=%2250%22 y=%2240%22 width=%22300%22 height=%2220%22/><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2218%22 font-family=%22Arial%22>⚾ Fenway</text></svg>')">
+                    <div class="tour-category sports">Sports</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Fenway Park & Kenmore Square</div>
+                    <div class="tour-description">America's most beloved ballpark featuring the Green Monster, Red Sox history, and surrounding neighborhood.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 95 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.6 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-td-garden.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23000000%22 width=%22400%22 height=%22200%22/><circle fill=%22%23FFD700%22 cx=%22200%22 cy=%22100%22 r=%2250%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22black%22 font-size=%2216%22 font-family=%22Arial%22>🏀🏒 TD</text></svg>')">
+                    <div class="tour-category sports">Sports</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">TD Garden & North Station</div>
+                    <div class="tour-description">Home of the Celtics and Bruins, featuring championship history, modern arena, and transportation hub.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 80 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.4 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Museums & Culture</h2>
+            <p>World-class art, science, and cultural institutions</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-museum-of-fine-arts.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23800080%22 width=%22400%22 height=%22200%22/><rect fill=%22%23FFD700%22 x=%22100%22 y=%2250%22 width=%22200%22 height=%22100%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22%23800080%22 font-size=%2216%22 font-family=%22Arial%22>🎨 MFA</text></svg>')">
+                    <div class="tour-category museums">Museums</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Museum of Fine Arts</div>
+                    <div class="tour-description">World-renowned art collection featuring masterpieces from ancient civilizations to contemporary works.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 110 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-museum-of-science.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23483D8B%22 width=%22400%22 height=%22200%22/><circle fill=%22%2300FFFF%22 cx=%22200%22 cy=%22100%22 r=%2260%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22%23483D8B%22 font-size=%2214%22 font-family=%22Arial%22>🧪 Science</text></svg>')">
+                    <div class="tour-category museums">Museums</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Museum of Science</div>
+                    <div class="tour-description">Interactive exhibits, IMAX theater, planetarium, and hands-on learning experiences for all ages.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 95 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-isabella-stewart-gardner.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23D2691E%22 width=%22400%22 height=%22200%22/><rect fill=%22%23F4A460%22 x=%22150%22 y=%2250%22 width=%22100%22 height=%22100%22/><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22 font-family=%22Arial%22>🏛️ Gardner</text></svg>')">
+                    <div class="tour-category museums">Museums</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Isabella Stewart Gardner Museum</div>
+                    <div class="tour-description">Unique Venetian-style palace housing eclectic art collection and famous for the 1990 art heist mystery.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 85 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.3 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-new-england-aquarium.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23006400%22 width=%22400%22 height=%22200%22/><circle fill=%22%2320B2AA%22 cx=%22200%22 cy=%22100%22 r=%2260%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>🐠 Aquarium</text></svg>')">
+                    <div class="tour-category museums">Museums</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">New England Aquarium</div>
+                    <div class="tour-description">Marine life from around the world, giant ocean tank, IMAX theater, and harbor seal exhibits.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 90 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.2 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-boston-childrens-museum.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23FF6347%22 width=%22400%22 height=%22200%22/><circle fill=%22%23FFD700%22 cx=%22120%22 cy=%2280%22 r=%2230%22/><circle fill=%22%2332CD32%22 cx=%22200%22 cy=%22120%22 r=%2225%22/><circle fill=%22%231E90FF%22 cx=%22280%22 cy=%2280%22 r=%2235%22/><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22 font-family=%22Arial%22>🎈 Children</text></svg>')">
+                    <div class="tour-category museums">Museums</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Boston Children's Museum</div>
+                    <div class="tour-description">Interactive exhibits designed for children, featuring hands-on learning, cultural displays, and creative play areas.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 70 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.0 mile</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Cultural Districts</h2>
+            <p>Diverse neighborhoods showcasing Boston's multicultural heritage</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-north-end.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23008000%22 width=%22400%22 height=%22200%22/><rect fill=%22%23FFFFFF%22 x=%220%22 y=%2280%22 width=%22400%22 height=%2240%22/><rect fill=%22%23FF0000%22 x=%220%22 y=%22160%22 width=%22400%22 height=%2240%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22%23008000%22 font-size=%2218%22 font-family=%22Arial%22>🍝 North End</text></svg>')">
+                    <div class="tour-category cultural">Cultural</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">North End / Little Italy</div>
+                    <div class="tour-description">Authentic Italian culture, historic Paul Revere House, Old North Church, and legendary restaurants and bakeries.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 105 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-chinatown.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23FF0000%22 width=%22400%22 height=%22200%22/><rect fill=%22%23FFD700%22 x=%22100%22 y=%2250%22 width=%22200%22 height=%22100%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22%23FF0000%22 font-size=%2216%22 font-family=%22Arial%22>🏮 Chinatown</text></svg>')">
+                    <div class="tour-category cultural">Cultural</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Chinatown</div>
+                    <div class="tour-description">Vibrant Asian cultural district featuring authentic cuisine, traditional architecture, and community landmarks.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 85 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Shopping & Modern</h2>
+            <p>Contemporary Boston shopping and urban experiences</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-newbury-street.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23696969%22 width=%22400%22 height=%22200%22/><rect fill=%22%23FFB6C1%22 x=%2250%22 y=%2250%22 width=%2280%22 height=%22100%22/><rect fill=%22%2398FB98%22 x=%22160%22 y=%2250%22 width=%2280%22 height=%22100%22/><rect fill=%22%23DDA0DD%22 x=%22270%22 y=%2250%22 width=%2280%22 height=%22100%22/><text x=%22200%22 y=%22180%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>🛍️ Newbury</text></svg>')">
+                    <div class="tour-category shopping">Shopping</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Newbury Street</div>
+                    <div class="tour-description">Boston's premier shopping destination featuring boutiques, galleries, cafes, and Victorian architecture.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 90 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.6 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-faneuil-hall.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%234682B4%22 width=%22400%22 height=%22200%22/><rect fill=%22%23F5DEB3%22 x=%2280%22 y=%2240%22 width=%22240%22 height=%22120%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22%234682B4%22 font-size=%2214%22 font-family=%22Arial%22>🏛️ Faneuil Hall</text></svg>')">
+                    <div class="tour-category shopping">Shopping</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Faneuil Hall / Quincy Market</div>
+                    <div class="tour-description">Historic marketplace combining Revolutionary War history with modern shopping, dining, and street performances.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 75 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.3 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-ready">READY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-prudential-copley.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23708090%22 width=%22400%22 height=%22200%22/><rect fill=%22%23C0C0C0%22 x=%22120%22 y=%2220%22 width=%2260%22 height=%22160%22/><rect fill=%22%23C0C0C0%22 x=%22220%22 y=%2250%22 width=%2260%22 height=%22130%22/><text x=%22200%22 y=%22190%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22 font-family=%22Arial%22>🏢 Prudential</text></svg>')">
+                    <div class="tour-category shopping">Shopping</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Prudential Center / Copley Square</div>
+                    <div class="tour-description">Modern Boston featuring skyscrapers, shopping centers, Trinity Church, and Boston Public Library.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 80 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.4 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Neighborhoods & Architecture</h2>
+            <p>Discover Boston's diverse residential districts and architectural gems</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-back-bay-victorian.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23DEB887%22 width=%22400%22 height=%22200%22/><rect fill=%22%23D2691E%22 x=%2250%22 y=%2240%22 width=%2280%22 height=%22120%22/><rect fill=%22%23D2691E%22 x=%22160%22 y=%2240%22 width=%2280%22 height=%22120%22/><rect fill=%22%23D2691E%22 x=%22270%22 y=%2240%22 width=%2280%22 height=%22120%22/><text x=%22200%22 y=%22185%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22 font-family=%22Arial%22>🏘️ Back Bay</text></svg>')">
+                    <div class="tour-category neighborhoods">Neighborhoods</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Back Bay Victorian Architecture</div>
+                    <div class="tour-description">Elegant brownstones, architectural walking tour showcasing Victorian design, historic homes, and urban planning.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 85 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.7 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-south-end.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23CD853F%22 width=%22400%22 height=%22200%22/><rect fill=%22%23F4A460%22 x=%2280%22 y=%2260%22 width=%22240%22 height=%2280%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22%23654321%22 font-size=%2216%22 font-family=%22Arial%22>🏛️ South End</text></svg>')">
+                    <div class="tour-category neighborhoods">Neighborhoods</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">South End</div>
+                    <div class="tour-description">Largest collection of Victorian architecture in America, featuring beautiful parks, galleries, and restaurants.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 90 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-jamaica-plain.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23FF4500%22 width=%22400%22 height=%22200%22/><rect fill=%22%2332CD32%22 x=%2280%22 y=%2260%22 width=%22240%22 height=%2280%22/><text x=%22200%22 y=%22105%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22 font-family=%22Arial%22>🎨 Jamaica Plain</text></svg>')">
+                    <div class="tour-category neighborhoods">Neighborhoods</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Jamaica Plain</div>
+                    <div class="tour-description">Hip, diverse neighborhood known for street art, craft breweries, independent shops, and cultural diversity.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 95 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.0 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-davis-square.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%236A5ACD%22 width=%22400%22 height=%22200%22/><circle fill=%22%23FFD700%22 cx=%22200%22 cy=%22100%22 r=%2250%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22%236A5ACD%22 font-size=%2214%22 font-family=%22Arial%22>🎭 Davis</text></svg>')">
+                    <div class="tour-category neighborhoods">Neighborhoods</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Davis Square (Somerville)</div>
+                    <div class="tour-description">Vibrant arts community, live music venues, eclectic dining, and bohemian culture just outside Boston.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 80 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Waterfront & Nature</h2>
+            <p>Boston's beautiful harbors, islands, and natural spaces</p>
+        </div>
+        
+        <div class="tours-grid">
+            <div class="tour-card" onclick="window.location.href='tour-boston-harbor.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23191970%22 width=%22400%22 height=%22200%22/><path d=%22M0,100 Q100,60 200,100 T400,100 L400,200 L0,200 Z%22 fill=%22%234169E1%22/><rect fill=%22%238B4513%22 x=%22160%22 y=%2280%22 width=%2280%22 height=%2240%22/><text x=%22200%22 y=%22185%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>⚓ Harbor</text></svg>')">
+                    <div class="tour-category waterfront">Waterfront</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Boston Harbor / Waterfront</div>
+                    <div class="tour-description">Maritime history featuring USS Constitution, Tea Party sites, harbor islands, and spectacular water views.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 100 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.2 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-castle-island.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%2300CED1%22 width=%22400%22 height=%22200%22/><circle fill=%22%23F4A460%22 cx=%22200%22 cy=%22100%22 r=%2260%22/><rect fill=%22%23696969%22 x=%22180%22 y=%2260%22 width=%2240%22 height=%2260%22/><text x=%22200%22 y=%22185%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>🏰 Castle Island</text></svg>')">
+                    <div class="tour-category waterfront">Waterfront</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Castle Island</div>
+                    <div class="tour-description">Historic fort, beautiful beach walks, harbor views, and classic New England seaside recreation area.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 85 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 1.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-walden-pond.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23228B22%22 width=%22400%22 height=%22200%22/><circle fill=%22%2300BFFF%22 cx=%22200%22 cy=%22100%22 r=%2260%22/><rect fill=%22%238B4513%22 x=%22150%22 y=%22140%22 width=%22100%22 height=%2240%22/><text x=%22200%22 y=%22190%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22 font-family=%22Arial%22>🌲 Walden</text></svg>')">
+                    <div class="tour-category nature">Nature</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Walden Pond</div>
+                    <div class="tour-description">Thoreau's famous retreat, transcendentalist philosophy, pristine natural beauty, and literary pilgrimage site.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 110 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.5 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card" onclick="window.location.href='tour-salem.html'">
+                <div class="tour-image" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 200%22><rect fill=%22%23800080%22 width=%22400%22 height=%22200%22/><circle fill=%22%23FFD700%22 cx=%22200%22 cy=%22100%22 r=%2250%22/><text x=%22200%22 y=%22110%22 text-anchor=%22middle%22 fill=%22%23800080%22 font-size=%2216%22 font-family=%22Arial%22>🔮 Salem</text></svg>')">
+                    <div class="tour-category nature">Nature</div>
+                </div>
+                <div class="tour-content">
+                    <div class="tour-title">Salem</div>
+                    <div class="tour-description">Witch trials history, maritime heritage, spooky tourism, and fascinating colonial American social dynamics.</div>
+                    <div class="tour-stats">
+                        <div class="tour-stat">⏱️ 120 minutes</div>
+                        <div class="tour-stat">🚶‍♂️ 2.8 miles</div>
+                        <div class="tour-stat">📍 10 stops</div>
+                        <span class="status-coming">COMING SOON</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Coming Soon</h2>
+            <p>Additional tours currently in development</p>
+        </div>
+        
+        <div style="text-align: center; color: rgba(255,255,255,0.8); padding: 2rem;">
+            <p>🚀 More amazing Boston experiences coming soon!</p>
+            <p>Join our beta community to be the first to try new tours</p>
+        </div>
+    </div>
+
+    <style>
+        .tour-card:hover .tour-title {
+            color: #6366f1;
+        }
+    </style>
+</body>
+</html>

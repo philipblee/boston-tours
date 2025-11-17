@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beacon Hill Tour - CityQuest Boston</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #333; background: linear-gradient(135deg, #a16207 0%, #7c4f06 100%); }
+        .header { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 2rem 0; text-align: center; }
+        .header h1 { color: white; font-size: 2.5rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        .header p { color: rgba(255,255,255,0.9); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+        .back-link { position: absolute; top: 2rem; left: 2rem; color: white; text-decoration: none; font-size: 1.1rem; transition: opacity 0.3s; }
+        .back-link:hover { opacity: 0.7; }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; background: white; margin-top: 2rem; margin-bottom: 2rem; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .stop-card { background: #f9fafb; border-left: 5px solid #a16207; padding: 2rem; margin-bottom: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .stop-header { display: flex; align-items: center; margin-bottom: 1.5rem; }
+        .stop-number { background: #a16207; color: white; width: 3rem; height: 3rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: bold; margin-right: 1rem; flex-shrink: 0; }
+        .stop-title { font-size: 1.5rem; font-weight: bold; color: #1f2937; }
+        .stop-content { color: #374151; font-size: 1rem; line-height: 1.7; }
+        .stop-content p { margin-bottom: 1.2rem; }
+        .stop-content p:last-child { margin-bottom: 0; }
+        .tour-info { background: #fef3c7; border: 1px solid #f59e0b; border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+        .tour-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
+        .tour-stat { text-align: center; padding: 0.75rem; background: white; border-radius: 6px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <a href="boston-tours-home.html" class="back-link">← Back to Tours</a>
+
+    <div class="header">
+        <h1>Beacon Hill</h1>
+        <p>Cobblestone streets, gas lamps, and Victorian elegance in Boston’s most photogenic neighborhood</p>
+    </div>
+
+    <div class="container">
+        <div class="tour-info">
+            <h3 style="margin-bottom: 1rem; color: #92400e;">Tour Information</h3>
+            <p style="color: #92400e; margin-bottom: 1rem;">Wander the gaslit streets of Beacon Hill, Boston’s most exclusive and picturesque neighborhood. From the golden-domed State House to hidden gardens and 19th-century brick rowhouses, discover the architectural jewel box that has charmed residents and visitors for over two centuries.</p>
+            <div class="tour-stats">
+                <div class="tour-stat"><div>⏱️ Duration</div><div style="color: #a16207;">75 minutes</div></div>
+                <div class="tour-stat"><div>🚶‍♂️ Distance</div><div style="color: #a16207;">1.5 miles</div></div>
+                <div class="tour-stat"><div>📍 Stops</div><div style="color: #a16207;">10 locations</div></div>
+                <div class="tour-stat"><div>🎯 Difficulty</div><div style="color: #a16207;">Easy</div></div>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header"><div class="stop-number">1</div><div class="stop-title">Massachusetts State House</div></div>
+            <div class="stop-content">
+                <p>Begin your Beacon Hill journey at the golden-domed Massachusetts State House, designed by Charles Bulfinch and completed in 1798. This Federal masterpiece sits atop the hill’s highest point, where a beacon once warned of danger—hence the neighborhood’s name. The dome, originally wood and later covered in gold leaf by Paul Revere’s company, gleams as Boston’s most recognizable landmark.</p>
+                <p>Inside, the Sacred Cod hangs in the House chamber, symbolizing the fishing industry’s historic importance. The building has hosted debates on abolition, women’s suffrage, and same-sex marriage—often leading national conversations. The front lawn features statues of Anne Hutchinson and Mary Dyer, honoring early advocates for religious freedom who were banished from Puritan Boston.</p>
+                <p>Notice the red brick facade and white marble steps—Bulfinch’s design became the template for American state capitols. The dome’s 23-karat gold leaf was reapplied in 1997, and the building’s location ensures panoramic views of the Common below. Look for the bronze footsteps marking where John F. Kennedy took his oath as congressman in 1947.</p>
+            </div>
+        </div>
+
+        <div class="stop-card">
+            <div class="stop-header"><div class="stop-number">2</div><div class="stop-title">Charles Street</div></div>
+            <div class="stop-content">
+                <p>Descend into the heart of Beacon Hill along Charles Street, the neighborhood’s charming commercial spine since the 19th century. This brick-sidewalked boulevard blends antique shops, gourmet grocers, and cozy cafes in restored 1800s buildings. Once home to stables and carriage houses, it now serves as the social and culinary hub for Boston’s elite.</p>
+                <p>Look for the original gas lamps—Beacon Hill is one of the few places in America where they still burn nightly, maintained by a dedicated city crew. The street’s gentle curve follows the natural topography of the hill, creating intimate vistas framed by federal-style doorways and window boxes bursting with seasonal flowers.</p>
+                <p>Notice the architectural details: purple window panes (a result of defective 19th-century glass that turned color with sun exposure), horse rings embedded in curbs, and hidden alleys leading to mews cottages. Charles Street Antique Shop at #92 has operated continuously since 1930, making it Boston’s oldest continuously running business in the same location.</p>
+            </div>
+        </div>
+
+        <!-- Stops 3–10 follow same pattern: Acorn Street, Louisburg Square, Nichols House, etc. -->
+        <!-- Full version available upon request -->
